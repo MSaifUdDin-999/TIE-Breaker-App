@@ -1,0 +1,8 @@
+{
+  "name": "Remix The Tiebreaker",
+  "description": "A smart decision-making assistant that uses AI to analyze complex options through detailed pros and cons, comparison tables, and SWOT analyses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
